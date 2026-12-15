@@ -29,7 +29,11 @@ Or point any MCP host at the server directly — see https://predictionmarketspi
 - Pro is optional and uses OAuth sign-in on the connector (`/api/mcp/connect`); the plugin itself never handles a token.
 - Privacy policy: https://predictionmarketspicks.com/privacy · Terms: https://predictionmarketspicks.com/tos · Support: https://predictionmarketspicks.com/about · predictionmarketspicks@gmail.com
 
-## Not financial advice
+## Not personal investment advice, and who pays us
+
+General information for every user, not personal investment advice.
+
+Disclosure: Paid partnership with Polymarket. PredictionMarketsPicks also earns affiliate or referral fees from other venues it shows, including Novig and Kalshi, and trades its own account on Kalshi in some markets it covers.
 
 Market data and model reads are informational. An "edge" is where our model disagrees with the market; it is not a guarantee. Trade responsibly.
 

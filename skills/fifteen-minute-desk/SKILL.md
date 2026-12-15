@@ -27,3 +27,7 @@ Kalshi lists a new 15-minute up-or-down contract every 15 minutes on crypto, met
 ## Words and limits
 
 No picks, no "lock", no "guaranteed". Prices are Kalshi contract prices. If the reader asks what to do, answer with the numbers and the mechanics (target, settlement, time to close, fee at that price) and let them decide. Informational, not investment advice.
+
+General information for every user, not personal investment advice.
+
+Disclosure: Paid partnership with Polymarket. PredictionMarketsPicks also earns affiliate or referral fees from other venues it shows, including Novig and Kalshi, and trades its own account on Kalshi in some markets it covers.

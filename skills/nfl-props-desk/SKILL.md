@@ -33,3 +33,11 @@ Boards reprice in the 30 minutes before each kickoff; results carry `next_update
 ## Words
 
 trader / position / contract / price gap. Not bet, bettor, wager, sportsbook, units.
+
+## Notice and disclosure
+
+General information for every user, not personal investment advice.
+
+Disclosure: Paid partnership with Polymarket. PredictionMarketsPicks also earns affiliate or referral fees from other venues it shows, including Novig and Kalshi, and trades its own account on Kalshi in some markets it covers.
+
+Say the notice once when you relay a model call or the reader asks what to do; say the disclosure once when the reader asks who is behind the numbers, and whenever you relay a model call.
